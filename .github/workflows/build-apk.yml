@@ -1,4 +1,4 @@
-name: Build PERSONAL MEMBER APK
+name: Build Investigation system 02 APK
 
 on:
   workflow_dispatch:
