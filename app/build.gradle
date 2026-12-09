@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace 'com.personalmember.app'
+    namespace 'com.Investigationsystem02.app'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.personalmember.app'
+        applicationId 'com.Investigationsystem02.app'
         minSdk 23
         targetSdk 35
         versionCode 1
